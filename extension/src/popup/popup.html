@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PriceCompare</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <h1>PriceCompare</h1>
+      <p class="subtitle">Compare prices across platforms</p>
+    </header>
+
+    <div class="popup-content">
+      <div class="search-section">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-input" 
+          placeholder="Search for a product..."
+        />
+        <button id="searchButton" class="search-button">Search</button>
+      </div>
+
+      <div class="recent-section">
+        <h2>Recent Comparisons</h2>
+        <div id="recentComparisons" class="recent-list">
+          <p class="empty-state">No recent comparisons</p>
+        </div>
+      </div>
+
+      <div class="status-section">
+        <div class="status-indicator">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">Ready</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="popup-footer">
+      <a href="#" id="settingsLink" class="footer-link">Settings</a>
+      <a href="#" id="helpLink" class="footer-link">Help</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
